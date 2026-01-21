@@ -1,0 +1,16 @@
+:root { color-scheme: dark; }
+body { margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; background: #0b0b0f; color: #e7e7ee; }
+button, input, select { font: inherit; }
+.container { max-width: 1100px; margin: 0 auto; padding: 16px; }
+.card { background: #12121a; border: 1px solid #232334; border-radius: 14px; padding: 14px; }
+.row { display: flex; gap: 12px; flex-wrap: wrap; }
+.row > * { flex: 1 1 260px; }
+.h1 { font-size: 22px; font-weight: 700; margin: 0 0 8px; }
+.small { opacity: .8; font-size: 12px; }
+.label { display:block; font-size: 12px; opacity: .85; margin-bottom: 6px; }
+.input { width: 100%; padding: 10px 12px; border-radius: 12px; border: 1px solid #2a2a3e; background: #0f0f16; color: #e7e7ee; }
+.btn { padding: 10px 12px; border-radius: 12px; border: 1px solid #2a2a3e; background: #171725; color: #e7e7ee; cursor: pointer; }
+.btn:hover { filter: brightness(1.08); }
+.queue { list-style: none; padding: 0; margin: 10px 0 0; }
+.queue li { padding: 10px 12px; border-radius: 12px; border: 1px solid #232334; margin-bottom: 8px; background: #0f0f16; }
+.code { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace; }
